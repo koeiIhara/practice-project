@@ -15,14 +15,14 @@ export default function Home() {
               ここに動画時間
             </span>
           </div>
-          <div className="flex gap-2 px-1">
+          <div className="flex gap-2 px-1 h-16">
             <div className="w-10 h-10 bg-blue-400 rounded-full flex-shrink-0" />
-            <div className="flex flex-col flex-1 gap-px">
+            <div className="flex flex-col flex-1 gap-px ">
               <span className="text-white font-bold text-sm">ここにタイトル</span>
-              <span className="text-gray-400 text-sm">ここにアーティスト</span>
-              <span className="text-gray-400 text-sm">ここに視聴回数と投稿日</span>
+              <span className="text-gray-400 text-xs mt-auto">ここにアーティスト</span>
+              <span className="text-gray-400 text-xs mt-auto">ここに視聴回数と投稿日</span>
             </div>
-            <div className="text-gray-400 text-xl">⋮</div>
+            <div className="text-gray-400 text-xl text-white">⋮</div>
           </div>
         </div>
 
